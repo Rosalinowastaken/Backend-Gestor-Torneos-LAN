@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <title>Torneo Creado</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: sans-serif;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 50%;
+    }
+
+    th,
+    td {
+      border: 1px solid black;
+      padding: 8px;
+      text-align: left;
+    }
+
+    img {
+      max-width: 50%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <h2>Torneo Creado</h2>
+
+  <table>
+    <tr>
+      <th>Nombre:</th>
+      <td>{{ tournament.name }}</td>
+    </tr>
+    <tr>
+      <th>Fecha:</th>
+      <td>{{ tournament.date }}</td>
+    </tr>
+    <tr>
+      <th>Ubicación:</th>
+      <td>{{ tournament.location }}</td>
+    </tr>
+    <tr>
+      <th>ID del Juego:</th>
+      <td>{{ tournament.game_id }}</td>
+    </tr>
+  </table>
+
+  <h3>Mapa</h3>
+  <img src="data:image/png;base64,{{ map_image }}" alt="Mapa del Torneo">
+</body>
+</html>

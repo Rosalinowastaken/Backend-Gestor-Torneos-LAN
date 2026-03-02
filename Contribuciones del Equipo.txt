@@ -1,0 +1,7 @@
+Contribuciones del Equipo
+
+El desarrollo del sistema ha sido estructurado en distintas áreas, cada una a cargo de una persona:
+
+Guillermo: Responsable de la lógica de base de datos, asegurando la integridad y eficiencia en la gestión de la información y creación de esta. Además, ha desarrollado la generación automatizada de PDFs y el sistema de envío de correos electrónicos.
+
+Rosalino: Encargado del diseño y desarrollo de la interfaz gráfica, asegurando una experiencia de usuario intuitiva y funcional. También ha implementado la conexión con la lógica de base de datos, permitiendo la integración de la búsqueda de torneos y la visualización del scoreboard.

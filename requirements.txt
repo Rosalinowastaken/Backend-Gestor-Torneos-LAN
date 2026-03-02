@@ -1,0 +1,11 @@
+matplotlib==3.10.0
+mysql-connector-python==9.2.0
+python-dotenv==1.0.1
+requests==2.32.3
+async-tkinter-loop==0.9.3
+# Esto usa un fork ya que el original había dejado de funcionar correctamente
+tkintermapview @ git+https://github.com/alex-schulster/TkinterMapView.git@b14e4d9a0b3ac799b3da13c98169d99f89d37e6f
+Jinja2==3.1.5
+pdfkit==1.0.0
+tkcalendar==1.6.1
+pillow==11.1.0

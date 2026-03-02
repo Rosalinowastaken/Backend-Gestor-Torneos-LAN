@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <title>Resumen de Usuario</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body {
+        font-family: sans-serif;
+      }
+      table {
+        border-collapse: collapse;
+        width: 50%;
+      }
+      th,
+      td {
+        border: 1px solid black;
+        padding: 8px;
+        text-align: left;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Resumen de Usuario</h2>
+
+    <table>
+      <tr>
+        <th>Nombre:</th>
+        <td>{{ user.name }}</td>
+      </tr>
+      <tr>
+        <th>Apellido:</th>
+        <td>{{ user.surname }}</td>
+      </tr>
+      <tr>
+        <th>Correo electrónico:</th>
+        <td>{{ user.email }}</td>
+      </tr>
+      <tr>
+        <th>Fecha de nacimiento:</th>
+        <td>{{ user.birthdate }}</td>
+      </tr>
+    </table>
+
+    <h3>Victorias</h3>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Torneo</th>
+          <th>Partido</th>
+          <th>Compañeros de equipo</th>
+          <th>Oponentes</th>
+          <th>Resultado</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for victory in victories %}
+        <tr>
+          <td>{{ victory.tournament_name }}</td>
+          <td>{{ victory.match_id }}</td>
+          <td>{{ victory.teammates }}</td>
+          <td>{{ victory.opponents }}</td>
+          <td>{{ victory.result }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </body>
+</html>
