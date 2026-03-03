@@ -1,4 +1,4 @@
-LAN Party Organizer:
+﻿LAN Party Organizer:
 
 - Crear usuarios
 - Eliminar usuarios
@@ -24,5 +24,5 @@ Graficas:
 - Puntuación media de un torneo
 
 
-Multitarea:
+Multijob:
 - Al solicitar pdfs o graficas, se dispara un hilo
