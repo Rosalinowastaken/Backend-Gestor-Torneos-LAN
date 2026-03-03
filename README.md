@@ -1,4 +1,4 @@
-# Organizador-Torneos-LAN
+﻿# Backend-Gestor-Torneos-LAN
 
 Una aplicación de escritorio diseñada para agilizar la organización de torneos de videojuegos en redes locales (LAN).
 
@@ -13,3 +13,4 @@ Una aplicación de escritorio diseñada para agilizar la organización de torneo
 - **Framework GUI**: Tkinter + async_tkinter_loop.
 - **Componentes**: Estructura modular en `base_de_datos/` y `modulos/`.
 - **Lanzador**: Ejecución mediante `lanzador_app.py`.
+
